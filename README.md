@@ -1,40 +1,62 @@
-# Hi, I'm Aldiyanto (`aldxynnn`)
+# Hi, I'm Aldiyanto 👋
 
-**Software Engineer — Full-Stack Web & Mobile Systems (TypeScript · Kotlin · Swift · Flutter)**
+Informatics student · Full-stack developer (Web & Android) · Looking for **Software Engineering internships** (Indonesia / Remote)
 
-I build real-time transactional web platforms, native mobile apps, and local-first AI agents engineered around strict type safety, deterministic fallbacks, database concurrency controls, and automated CI verification.
+I like building complete products end to end — database, API, web app, and mobile app — around real problems.
+Right now I'm going deep on **TypeScript + PostgreSQL** and **Android (Kotlin)**.
 
-[**Portfolio Website**](https://aldiyanto-portfolio.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/aldxynnn) · [**Email**](mailto:aldiyantooo94@gmail.com)
-
----
-
-## Flagship Systems
-
-| Project | Stack | Engineering Highlights | Live & Releases |
-| :--- | :--- | :--- | :--- |
-| **[PanganRescue](https://github.com/aldxynnn/panganrescue)** | Next.js 15, TypeScript, Supabase PostGIS, MapLibre GL | Real-time food surplus rescue & dispatch network with atomic `SELECT ... FOR UPDATE` claiming, PostGIS `<= 250m` POD geofencing, strict CSP + `FORCE RLS`, and 133 automated tests (106 Vitest + 27 Playwright/WCAG). | [Live Demo](https://panganrescue.vercel.app/) · [Concurrency Lab](https://panganrescue.vercel.app/engineering) |
-| **[FLOW](https://github.com/aldxynnn/FLOW)** | Kotlin, Spring Boot 4, React 19, `deck.gl`, Jetpack Compose, PostGIS | Multi-surface 3D fleet dispatch & edge telematics platform featuring single-use WebSocket ticket auth, 3-second batched GPS ingestion, SHA-256 hash-chained audit logs, `k6` load suite, and an offline-first Room/WorkManager Android driver app. | [Live Console](https://flow-fleet-operations.vercel.app) · [Android APK](https://github.com/aldxynnn/FLOW/releases/latest) |
-| **[DroidPilot](https://github.com/aldxynnn/DroidPilot)** | Kotlin, Jetpack Compose, Android `AccessibilityService`, React 19 | Autonomous Android UI execution agent with 0-token local popup/start recovery, on-device anti-scam Screen Guardian, Set-of-Mark vision fallback, mid-flight voice replanning, loopback `127.0.0.1` WebSocket bridge, and 146 unit tests. | [Mission Control](https://droidpilot-mission-control.vercel.app) · [Android APK](https://github.com/aldxynnn/DroidPilot/releases/latest) |
-| **[ProcureFlow](https://github.com/aldxynnn/ProcureFlow)** | Next.js 16, NestJS 11, PostgreSQL, Prisma, BullMQ / Redis | Multi-tenant Source-to-Pay & 7-category deterministic 3-Way Match (`PO ↔ GRN ↔ Invoice`) platform with row-locked department budgets, multimodal invoice OCR + Gemini fallback chain, rotating HMAC refresh tokens, and 1-click 5-role RBAC sandbox. | [Live Sandbox](https://procureflow-hq.vercel.app) |
-| **[AROMA POS (`kuliner-msme`)](https://github.com/aldxynnn/kuliner-msme)** | NestJS 10, Prisma, PostgreSQL, React 18, Kotlin Jetpack Compose | Integrated culinary MSME QR table self-ordering web app and native Android cashier POS sharing a unified transactional API, live kitchen queue tracking, A5 table QR PDF printing, and daily operational surplus reporting. | [Customer Web](https://aroma-ayam-goreng-lengkuas.vercel.app/) · [POS APK](https://github.com/aldxynnn/kuliner-msme/releases/latest) |
-| **[DropPort](https://github.com/aldxynnn/dropport)** | Swift 6, SwiftUI, `Network.framework`, `ActivityKit`, `SwiftData` | Zero-dependency, 100% offline AirDrop-to-browser LAN file & 4K video bridge embedding a byte-level HTTP/1.1 streaming server inside iOS with Share Extension handoff, Dynamic Island Live Activity, and pure-Swift streaming `.zip` downloads. | [iOS `.ipa` Release](https://github.com/aldxynnn/dropport/releases/latest) |
-
-### Companion Desktop & Cross-Platform Projects
-- **[GhostOS](https://github.com/aldxynnn/ghost-os)** (`Python FastAPI` · `Windows UIA` · `Electron + React`): Local-first Windows UI operator & click-through visual HUD with 0-token semantic skill replay, `127.0.0.1` Ollama diagnostics, `DroidPilot` loopback cross-device mesh, and standalone Windows `.exe` builds ([Releases](https://github.com/aldxynnn/ghost-os/releases/latest)).
-- **[RITMA](https://github.com/aldxynnn/Ritma)** (`Flutter` · `Dart` · `Riverpod` · `Supabase RLS`): Multi-tenant gym & boutique studio operations platform with rotating 60-second signed QR passes, `FOR UPDATE` class capacity locking, and append-only credit ledgers ([Live Web App](https://ritma-pi.vercel.app)).
+[Portfolio](https://aldiyanto-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aldxynnn) · [Email](mailto:aldiyantooo94@gmail.com)
 
 ---
 
-## Core Tech Stack
+## Featured Projects
 
-- **Languages:** TypeScript, Kotlin, Swift 6, Dart, Python, SQL (PostgreSQL / PLpgSQL)
-- **Web & Frontend:** Next.js (App Router), React 19, Tailwind CSS, TanStack Query, MapLibre GL, `deck.gl`
-- **Mobile & Desktop:** Android (Jetpack Compose, Hilt, Room, WorkManager, `AccessibilityService`), iOS (SwiftUI, `Network.framework`, WidgetKit/ActivityKit), Flutter (Riverpod, GoRouter), Electron
-- **Backend & Data:** NestJS, Spring Boot, FastAPI, PostgreSQL + PostGIS, Supabase (Auth, Realtime, Storage, Strict RLS), Prisma, Flyway, Redis / BullMQ
-- **Testing & Delivery:** Vitest, Jest, JUnit, Swift Testing, Pytest, Playwright (`@axe-core/playwright`), `k6`, Docker, GitHub Actions CI, Vercel, Railway
+### 🍗 [AROMA POS](https://github.com/aldxynnn/kuliner-msme) — ordering & cashier system for a real food business
+Built with **Ayam Goreng Lengkuas Aroma**, a local culinary MSME (university project with a real client).
+Customers order by scanning a QR code on their table, the cashier manages orders on an Android POS app, and the owner gets daily sales reports.
+`NestJS` `PostgreSQL` `Prisma` `React` `Kotlin` `Jetpack Compose`
+· [Live](https://aroma-ayam-goreng-lengkuas.vercel.app/) · [Android APK](https://github.com/aldxynnn/kuliner-msme/releases/latest)
+
+### 🥗 [PanganRescue](https://github.com/aldxynnn/panganrescue) — rescuing surplus food before it's wasted
+Restaurants post leftover food, social organizations claim it, and volunteer couriers deliver it.
+The database makes sure two people can't claim the same food at the same time, and deliveries are confirmed by the courier's location.
+`Next.js` `TypeScript` `Supabase` `PostGIS` `MapLibre`
+· [Live](https://panganrescue.vercel.app/)
+
+### 🧾 [ProcureFlow](https://github.com/aldxynnn/ProcureFlow) — purchasing & invoice checking for companies
+Covers the purchasing flow from request → approval → purchase order → goods received → invoice, and automatically checks that the PO, goods receipt, and invoice match before anything is paid (3-way match).
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ`
+· [Live sandbox](https://procureflow-hq.vercel.app)
+
+### 🚚 [FLOW](https://github.com/aldxynnn/FLOW) — fleet tracking & dispatch
+Dispatchers see vehicles move live on a map and assign jobs. Drivers use an Android app that keeps working without signal and syncs when they're back online.
+`Kotlin` `Spring Boot` `React` `PostgreSQL/PostGIS` `WebSocket` `Jetpack Compose`
+· [Live](https://flow-fleet-operations.vercel.app) · [Android APK](https://github.com/aldxynnn/FLOW/releases/latest)
+
+### 🏋️ [RITMA](https://github.com/aldxynnn/Ritma) — gym & studio management
+Memberships, QR check-in, class booking with capacity limits, and a credit system for classes and personal-training sessions. Each gym's data is isolated from other gyms.
+`Flutter` `Dart` `Riverpod` `Supabase`
+· [Live](https://ritma-pi.vercel.app)
+
+### 📲 [DropPort](https://github.com/aldxynnn/dropport) — iPhone ↔ browser file transfer, fully offline
+Send photos, videos, and files between an iPhone and any computer on the same Wi-Fi — no internet and nothing to install on the computer, just a browser. Built with Apple frameworks only.
+`Swift` `SwiftUI` `Network.framework`
+· [iOS build](https://github.com/aldxynnn/dropport/releases/latest)
 
 ---
 
-## Open to Opportunities
+## Experiments
+Side explorations into AI agents — not production apps.
+- **[DroidPilot](https://github.com/aldxynnn/DroidPilot)** — an Android agent that operates apps for you using Accessibility Service + an LLM.
+- **[GhostOS](https://github.com/aldxynnn/ghost-os)** — the same idea on Windows, using UI Automation and a local LLM.
 
-Available for **Software Engineer**, **Full-Stack Engineer**, and **Mobile Engineer (Android / iOS / Flutter)** roles (Indonesia & Remote). Reach out via **[aldiyanto-portfolio.vercel.app](https://aldiyanto-portfolio.vercel.app/)** or **[aldiyantooo94@gmail.com](mailto:aldiyantooo94@gmail.com)**.
+---
+
+## Tech
+- **Main:** TypeScript, Next.js, NestJS, PostgreSQL, Kotlin (Android / Jetpack Compose)
+- **Also used:** Spring Boot, Flutter, Swift / SwiftUI, Python / FastAPI, Supabase, Redis, Docker
+- **AI:** integrating LLM APIs (Gemini) into real app features
+- **Tools:** Git, GitHub Actions, Vercel, Railway
+
+## How I work
+I use AI coding assistants as part of my workflow. I own the product decisions, architecture, and database design, and I review, test, and debug everything I ship.
