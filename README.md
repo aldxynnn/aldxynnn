@@ -1,10 +1,18 @@
 # Aldiyanto (`aldxynnn`)
 
-**Software Engineer — Mobile (Android Kotlin · Flutter · iOS Swift) & Full-Stack Web (TypeScript, Next.js, NestJS, PostgreSQL)**
+**Software Engineer — Applied AI (Python, FastAPI, RAG, pgvector), Mobile (Android Kotlin · Flutter · iOS Swift) & Full-Stack Web (TypeScript, Next.js, NestJS, PostgreSQL)**
 
-7th-semester Informatics Engineering student focused on native/cross-platform mobile apps and transactional full-stack web systems — built around offline-first synchronization, database concurrency controls, row-level security, and automated CI verification.
+7th-semester Informatics Engineering student building grounded AI systems, native/cross-platform mobile apps, and transactional full-stack web applications — engineered around empirical evaluation, offline-first synchronization, database concurrency controls, row-level security, and automated CI verification.
 
 [**Portfolio**](https://aldiyanto-portfolio.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/aldxynnn) · [**Email**](mailto:aldiyantooo94@gmail.com)
+
+---
+
+## Applied AI Engineering
+
+| Project | Stack | Technical Scope | CI & Links |
+| :--- | :--- | :--- | :--- |
+| **[VeriRAG](https://github.com/aldxynnn/verirag)** | Python 3.12, FastAPI, Pydantic v2, PostgreSQL 18 + `pgvector`, Gemini 3.x / `gemini-embedding-2`, Next.js 16 | **Grounded Hybrid RAG, Structured Extraction & LLM Evaluation Workbench** combining `pgvector` HNSW + PostgreSQL GIN `tsvector` RRF retrieval, inline `[doc:p.X]` citation verification, abstention & prompt-injection guardrails, Pydantic v2 bounded-retry JSON extraction, per-request trace observability, a **30-case empirical `vector_only` vs `hybrid_rrf` evaluation suite** (`docs/EVALUATION.md`), and **30 CI tests** (22 Backend + live `pgvector:pg17` integration + 8 Web Vitest & Playwright CSP). | [![CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/verirag/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/verirag/actions/workflows/ci.yml)<br />[Live Workbench](https://verirag-rho.vercel.app) · [Eval Report](https://verirag-rho.vercel.app/evals) · [Release `v1.0.0`](https://github.com/aldxynnn/verirag/releases/tag/v1.0.0) |
 
 ---
 
@@ -30,14 +38,15 @@
 
 ## Core Tech Stack
 
+- **Applied AI:** Python 3.12, FastAPI, Pydantic v2, Hybrid RAG (Reciprocal Rank Fusion), PostgreSQL `pgvector` (HNSW) + GIN Full-Text Search, Google Gemini API (`gemini-3.8-flash`, `gemini-3.5-flash-lite`, `gemini-embedding-2`), LLM Evaluation & Guardrails
 - **Mobile:** Kotlin (Jetpack Compose, Hilt, Room, WorkManager, Coroutines/StateFlow, OkHttp/Retrofit), Flutter & Dart (Riverpod, GoRouter), Swift 6 & SwiftUI (`Network.framework`, `ActivityKit`, `SwiftData`)
 - **Full-Stack Web:** TypeScript, Next.js (App Router), React 19, NestJS, Spring Boot (Kotlin), Tailwind CSS, TanStack Query, MapLibre GL
-- **Data & Infrastructure:** PostgreSQL, PostGIS, Prisma, Flyway, Supabase (Auth, RLS, Storage, Realtime), Redis / BullMQ, Docker, GitHub Actions, Vercel, Railway
-- **Testing & Quality:** JUnit 4, MockWebServer, Testcontainers, Flutter Test, Swift Testing, Vitest, Jest, Supertest, Playwright (`@axe-core/playwright`)
+- **Data & Infrastructure:** PostgreSQL, `pgvector`, PostGIS, SQLAlchemy 2 (`asyncpg`), Alembic, Prisma, Flyway, Supabase (Auth, RLS, Storage, Realtime), Redis / BullMQ, Docker, GitHub Actions, Vercel, Railway
+- **Testing & Quality:** Pytest (`pytest-asyncio`), Ruff, Mypy, JUnit 4, MockWebServer, Testcontainers, Flutter Test, Swift Testing, Vitest, Jest, Supertest, Playwright (`@axe-core/playwright`)
 
 ---
 
 ## Contact
 
-Open to **Mobile Developer (Android / Flutter / iOS)** and **Full-Stack Software Engineer** internships and junior roles (Indonesia & Remote).  
+Open to **Applied AI Engineer**, **Mobile Developer (Android / Flutter / iOS)**, and **Full-Stack Software Engineer** internships and junior roles (Indonesia & Remote).  
 Reach me at **[aldiyantooo94@gmail.com](mailto:aldiyantooo94@gmail.com)** or **[aldiyanto-portfolio.vercel.app](https://aldiyanto-portfolio.vercel.app/)**.
