@@ -1,53 +1,42 @@
-# Aldiyanto (`aldxynnn`)
+# Aldiyanto
 
-**Software Engineer — Web, Mobile & Applied AI** · Serang, Banten, Indonesia
+**Software Engineer** · Serang, Banten, Indonesia
 
-Final-year B.Sc. Informatics Engineering student (GPA 3.86 / 4.00) building end-to-end full-stack web platforms, offline-first mobile applications, and grounded AI systems — backed by PostgreSQL/PostGIS data integrity, row-level security, and **500+ automated CI tests**.
+I'm a final-year Informatics Engineering student at Universitas Serang Raya. I spend most of my time building Android apps with Kotlin and Jetpack Compose. I also work on full-stack web apps and experiment with AI for document search and Android automation.
 
-[**Portfolio**](https://aldiyanto-portfolio.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/aldxynnn) · [**Email**](mailto:aldiyantooo94@gmail.com)
+I'm open to internships and junior software engineering roles in Indonesia or remotely.
 
----
+[Portfolio](https://aldiyanto-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aldxynnn) · [Email](mailto:aldiyantooo94@gmail.com)
 
-## Applied AI & Autonomous Agents
+## Selected projects
 
-| Project | Stack | Technical Scope | CI & Links |
-| :--- | :--- | :--- | :--- |
-| **[VeriRAG](https://github.com/aldxynnn/verirag)** | Python 3.12, FastAPI, Pydantic v2, PostgreSQL + `pgvector`, Gemini API, Next.js 16 | **Grounded Hybrid RAG & Eval Workbench** — `pgvector` HNSW + PostgreSQL FTS (`RRF`), verified `[doc:p.X]` citations, Pydantic v2 extraction, trace inspector, **30-case benchmark**, and **44 CI tests**. | [![CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/verirag/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/verirag/actions/workflows/ci.yml)<br />[Workbench](https://verirag-rho.vercel.app) · [Evals](https://verirag-rho.vercel.app/evals) · [`v1.0.2`](https://github.com/aldxynnn/verirag/releases/tag/v1.0.2) |
-| **[DroidPilot](https://github.com/aldxynnn/DroidPilot)** | Kotlin, Jetpack Compose, `AccessibilityService`, Room, Cloudflare Workers, React | **Android Cross-App UI Agent** — compressed UI-tree loop, Room self-healing selectors, Set-of-Mark vision fallback, deterministic HITL `SafetyGuard`, Edge AI failover proxy, and loopback debug inspector. | [![CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/DroidPilot/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/DroidPilot/actions/workflows/ci.yml)<br />[Web Inspector](https://droidpilot-mission-control.vercel.app) · [APK `v1.1.0`](https://github.com/aldxynnn/DroidPilot/releases/tag/v1.1.0) |
+### [FLOW](https://github.com/aldxynnn/FLOW)
 
----
+Drivers can record a trip on Android even when they lose signal. I used Room and WorkManager to sync updates in order once the phone reconnects. One tricky case was making sure a failed update for one trip wouldn't hold up another.
 
-## Mobile Engineering
+[Watch offline sync](https://github.com/aldxynnn/FLOW#offline-sync-in-action) · [See the tests](https://github.com/aldxynnn/FLOW/blob/main/android/app/src/test/java/com/aldxynnn/flow/core/work/OfflineSyncProcessorTest.kt) · [Web console](https://flow-fleet-operations.vercel.app)
 
-| Project | Stack | Technical Scope | CI & Links |
-| :--- | :--- | :--- | :--- |
-| **[FLOW](https://github.com/aldxynnn/FLOW)** | Kotlin, Compose, Hilt, Room, WorkManager, Spring Boot, PostGIS, React | **Offline-First Fleet Platform** — Android driver app (per-trip Room FIFO queue, `Idempotency-Key`, WorkManager sync, POD compression), Spring Boot/PostGIS API, live MapLibre console, and **139 CI tests**. | [![CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/FLOW/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/FLOW/actions/workflows/ci.yml)<br />[Live Console](https://flow-fleet-operations.vercel.app) · [APK `v2.2.2`](https://github.com/aldxynnn/FLOW/releases/tag/v2.2.2) |
-| **[AROMA POS](https://github.com/aldxynnn/kuliner-msme)** | Kotlin, Compose, `StateFlow`, NestJS, Prisma, PostgreSQL, React | **Culinary MSME POS & Table QR** — built for *Ayam Goreng Lengkuas Aroma* (Serang, Banten) with `StateFlow` MVVM cashier POS, A5 QR PDF stand printing, atomic payment locking, and **47 CI tests**. | [![CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/kuliner-msme/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/kuliner-msme/actions/workflows/ci.yml)<br />[Customer Web](https://aroma-ayam-goreng-lengkuas.vercel.app/?table=Meja%2001) · [APK `v1.2.1`](https://github.com/aldxynnn/kuliner-msme/releases/tag/v1.2.1) |
-| **[Ritma](https://github.com/aldxynnn/Ritma)** | Flutter, Dart, Riverpod, GoRouter, Supabase PostgreSQL RLS | **Multi-Tenant Gym Operations** — 60-second rotating signed QR passes, `SELECT ... FOR UPDATE` class capacity locking, append-only credit ledger, PostgreSQL RLS, and **55+ automated tests**. | [![CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/Ritma/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/Ritma/actions/workflows/ci.yml)<br />[Live Demo](https://ritma-pi.vercel.app) · [`v1.0.0`](https://github.com/aldxynnn/Ritma/releases/tag/v1.0.0) |
-| **[DropPort](https://github.com/aldxynnn/dropport)** | Swift 6, SwiftUI, `Network.framework`, `ActivityKit`, `SwiftData` | **Zero-Dependency iOS LAN Bridge** — embedded `NWListener` HTTP/1.1 streaming server, Share Extension handoff, Dynamic Island Live Activity, pure-Swift ZIP streaming, and **36 Swift Testing tests**. | [![iOS CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/dropport/ios-ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/dropport/actions/workflows/ios-ci.yml)<br />[iOS `.ipa` `v2.0.1`](https://github.com/aldxynnn/dropport/releases/tag/v2.0.1) |
+### [AROMA POS](https://github.com/aldxynnn/kuliner-msme)
 
----
+I built a QR ordering system for Ayam Goreng Lengkuas Aroma in Serang. Diners order from a web menu, and staff manage orders and confirm payments in an Android app.
 
-## Full-Stack Web Systems
+[Try the menu](https://aroma-ayam-goreng-lengkuas.vercel.app/?table=Meja%2001) · [Android screenshots](https://github.com/aldxynnn/kuliner-msme#screenshots)
 
-| Project | Stack | Technical Scope | CI & Links |
-| :--- | :--- | :--- | :--- |
-| **[ProcureFlow](https://github.com/aldxynnn/ProcureFlow)** | Next.js, TypeScript, NestJS, PostgreSQL, Prisma, Redis, BullMQ | **Multi-Tenant Source-to-Pay SaaS** — PR-to-PO workflow across 5 RBAC roles, `FOR UPDATE` budget locks, deterministic 3-Way Match + Gemini Invoice OCR, BullMQ queues, and **66 CI tests**. | [![CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/ProcureFlow/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/ProcureFlow/actions/workflows/ci.yml)<br />[Live Sandbox](https://procureflow-hq.vercel.app) · [`v2.1.0`](https://github.com/aldxynnn/ProcureFlow/releases/tag/v2.1.0) |
-| **[PanganRescue](https://github.com/aldxynnn/panganrescue)** | Next.js, TypeScript, Supabase PostGIS, MapLibre GL, Playwright | **Real-Time Food Surplus Rescue PWA** — PostGIS `ST_DWithin` spatial matching, atomic `FOR UPDATE` portion claims, `<= 250m` geofenced handover, `FORCE RLS`, and **136 CI tests** (incl. WCAG 2.1 AA). | [![CI](https://img.shields.io/github/actions/workflow/status/aldxynnn/panganrescue/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/aldxynnn/panganrescue/actions/workflows/ci.yml)<br />[Live PWA](https://panganrescue.vercel.app/) · [`v2.0.0`](https://github.com/aldxynnn/panganrescue/releases/tag/v2.0.0) |
+### [ProcureFlow](https://github.com/aldxynnn/ProcureFlow)
 
----
+A web app for purchase approvals built with Next.js and NestJS. It flags discrepancies between what a team ordered, what arrived, and what the supplier billed.
 
-## Core Tech Stack
+[Try the demo](https://procureflow-hq.vercel.app)
 
-- **Mobile:** Kotlin (Jetpack Compose, Hilt, Room, WorkManager, Coroutines/StateFlow, OkHttp/Retrofit), Flutter & Dart (Riverpod, GoRouter), Swift 6 & SwiftUI (`Network.framework`, `ActivityKit`, `SwiftData`)
-- **Full-Stack & Backend:** TypeScript, Next.js (App Router), React 19, NestJS, Spring Boot (Kotlin), FastAPI (Python 3.12), Tailwind CSS, TanStack Query, MapLibre GL
-- **Applied AI:** Hybrid RAG (`pgvector` HNSW + PostgreSQL GIN FTS RRF), Pydantic v2 Structured Extraction, Google Gemini API, LLM Evaluation & Deterministic Guardrails
-- **Data & Infrastructure:** PostgreSQL, PostGIS, `pgvector`, Prisma, SQLAlchemy 2, Flyway, Supabase (Auth, RLS, Realtime), Redis / BullMQ, Cloudflare Workers, Docker, GitHub Actions, Vercel, Railway
-- **Testing & Quality:** JUnit, MockK, Testcontainers, Flutter Test, Swift Testing, Pytest, Jest, Supertest, Vitest, Playwright (`@axe-core/playwright`)
+### [VeriRAG](https://github.com/aldxynnn/verirag)
 
----
+A document Q&A tool that links answers to their sources. I tested it with questions the documents can't answer to see when it would make a guess.
 
-## Contact
+[Try the demo](https://verirag-rho.vercel.app) · [View evaluations](https://verirag-rho.vercel.app/evals)
 
-Open to **Software Engineer (Full-Stack, Backend, Mobile, or Applied AI)** internships and junior roles (Indonesia & Remote).  
-Reach me at **[aldiyantooo94@gmail.com](mailto:aldiyantooo94@gmail.com)** or **[aldiyanto-portfolio.vercel.app](https://aldiyanto-portfolio.vercel.app/)**.
+## More projects
+
+- [Ritma](https://github.com/aldxynnn/Ritma) lets gym members book classes and check in with a QR pass. Built with Flutter.
+- [DropPort](https://github.com/aldxynnn/dropport) transfers files between an iPhone and a browser on the same local network. Built with SwiftUI.
+- [PanganRescue](https://github.com/aldxynnn/panganrescue) connects businesses with surplus food to nearby organizations that can collect it.
+- [DroidPilot](https://github.com/aldxynnn/DroidPilot) is an Android experiment in using AI to carry out tasks across apps.
